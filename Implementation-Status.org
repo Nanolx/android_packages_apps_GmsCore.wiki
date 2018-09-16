@@ -1,0 +1,22 @@
+Forked from [[https://github.com/microg/android_packages_apps_GmsCore/wiki/Implementation-Status][original microG wiki]] page
+
+| *API* | *Functionality* | *Crashing* | *Issues* |
+| Analytics | :ballot_box_with_check: Not intended | :white_check_mark: No | | 
+| Account Authentication | :ballot_box_with_check: Most | :white_check_mark: No | Minor issues |
+| Auto | :x: None | :x: Yes | |
+| Cast | :warning: Partial | :warning: Maybe | |
+| Cloud Messaging (GCM) | :white_check_mark: Full | :white_check_mark: No | |
+| Cloud Messaging (FCM) | :warning: Partial | :warning: Maybe | |
+| Drive | :warning: Partial | :warning: Maybe | |
+| Firebase Analytics | :ballot_box_with_check: Not intended | :warning: Maybe | |
+| Fitness | :x: None | :warning: Maybe | |
+| Fused Locations | :white_check_mark: Full | :white_check_mark: No | Does not honor AppOps! |
+| Games | :x: None | :warning: Maybe | [[https://github.com/microg/android_packages_apps_GmsCore/issues/163][#163]] |
+| Geofencing | :x: None | :white_check_mark: No | |
+| Maps API | :warning: Partial | :white_check_mark: No | Minor glitches |
+| Mobile Ads | :ballot_box_with_check: Not intended | :white_check_mark: No | |
+| Nearby | :x: None | :warning: Maybe | |
+| Plus | :warning: Partial | :warning: Maybe | Only basic account information |
+| SafetyNet | :warning: Partial | :white_check_mark: No | [[https://github.com/microg/android_packages_apps_GmsCore/issues/526][#526]] |
+| Vision | :x: None | :warning: Maybe | |
+| Wearable | :x: None | :warning: Maybe | [[https://github.com/microg/android_packages_apps_GmsCore/issues/4][#4]], Missing most APIs |
